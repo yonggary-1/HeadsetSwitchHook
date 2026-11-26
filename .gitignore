@@ -1,0 +1,7 @@
+dist/
+headsetswitchhook.json
+headsetswitchhook.json.tmp
+headsetswitchhook_*_bug_report_*.txt
+headsetswitchhook_crash.log
+res/*.res
+res/app_preview.png
